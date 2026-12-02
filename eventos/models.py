@@ -18,7 +18,7 @@ class Evento(models.Model):
         return self.cupos - ocupados
 
 
-class inscripcion(models.Model):
+class Inscripcion(models.Model):
     evento = models.ForeignKey(
         Evento,
         on_delete=models.CASCADE,
